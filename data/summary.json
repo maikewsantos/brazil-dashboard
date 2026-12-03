@@ -1,19 +1,19 @@
 {
- "run_utc": "2026-12-02T16:47:54Z",
+ "run_utc": "2026-12-03T13:33:34Z",
  "run_status": "ok",
- "last_successful_refresh_utc": "2026-12-02T16:47:54Z",
+ "last_successful_refresh_utc": "2026-12-03T13:33:34Z",
  "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-01",
-   "latest_value": 5.5686,
+   "latest_date": "2026-12-02",
+   "latest_value": 5.5912,
    "status": "ok",
    "previous_date": "2026-12-01",
    "previous_value": 5.5686,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Real effective exchange rate",
@@ -52,12 +52,12 @@
    "indicator": "Policy rate (Selic target)",
    "line": "Selic target",
    "units": "% per year",
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "latest_value": 13.75,
    "status": "ok",
    "previous_date": "2026-12-02",
    "previous_value": 13.75,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -74,23 +74,23 @@
    "indicator": "Carry: Selic minus Fed funds",
    "line": "Selic minus Fed funds (midpoint)",
    "units": "Percentage points",
-   "latest_date": "2026-12-02",
+   "latest_date": "2026-12-03",
    "latest_value": 9.875,
    "status": "ok",
    "previous_date": "2026-12-02",
    "previous_value": 9.875,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-01",
-   "latest_value": 20.96,
+   "latest_date": "2026-12-02",
+   "latest_value": 20.83,
    "status": "ok",
    "previous_date": "2026-12-01",
    "previous_value": 20.96,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Economic activity (IBC-Br)",
