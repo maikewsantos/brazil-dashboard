@@ -1,18 +1,18 @@
 {
- "run_utc": "2026-12-03T13:33:34Z",
+ "run_utc": "2026-12-03T20:59:44Z",
  "run_status": "ok",
- "last_successful_refresh_utc": "2026-12-03T13:33:34Z",
+ "last_successful_refresh_utc": "2026-12-03T20:59:44Z",
  "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-02",
-   "latest_value": 5.5912,
+   "latest_date": "2026-12-03",
+   "latest_value": 5.6065,
    "status": "ok",
-   "previous_date": "2026-12-01",
-   "previous_value": 5.5686,
+   "previous_date": "2026-12-02",
+   "previous_value": 5.5912,
    "new_observation": true
   },
   {
@@ -55,9 +55,9 @@
    "latest_date": "2026-12-03",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-02",
+   "previous_date": "2026-12-03",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -77,19 +77,19 @@
    "latest_date": "2026-12-03",
    "latest_value": 9.875,
    "status": "ok",
-   "previous_date": "2026-12-02",
+   "previous_date": "2026-12-03",
    "previous_value": 9.875,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-02",
-   "latest_value": 20.83,
+   "latest_date": "2026-12-03",
+   "latest_value": 20.4,
    "status": "ok",
-   "previous_date": "2026-12-01",
-   "previous_value": 20.96,
+   "previous_date": "2026-12-02",
+   "previous_value": 20.83,
    "new_observation": true
   },
   {
