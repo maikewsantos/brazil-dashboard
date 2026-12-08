@@ -1,21 +1,19 @@
 {
- "run_utc": "2026-12-08T07:05:59Z",
- "run_status": "partial: 1 of 12 indicators failed",
- "last_successful_refresh_utc": "2026-12-08T00:34:38Z",
- "errors": {
-  "selic": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
- },
+ "run_utc": "2026-12-08T22:27:18Z",
+ "run_status": "ok",
+ "last_successful_refresh_utc": "2026-12-08T22:27:18Z",
+ "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-07",
-   "latest_value": 5.6706,
+   "latest_date": "2026-12-08",
+   "latest_value": 5.7726,
    "status": "ok",
    "previous_date": "2026-12-07",
    "previous_value": 5.6706,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Real effective exchange rate",
@@ -56,7 +54,7 @@
    "units": "% per year",
    "latest_date": "2026-12-08",
    "latest_value": 13.75,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-12-08",
    "previous_value": 13.75,
    "new_observation": false
@@ -87,12 +85,12 @@
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-07",
-   "latest_value": 20.97,
+   "latest_date": "2026-12-08",
+   "latest_value": 21.63,
    "status": "ok",
    "previous_date": "2026-12-07",
    "previous_value": 20.97,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Economic activity (IBC-Br)",
