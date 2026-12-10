@@ -1,7 +1,7 @@
 {
- "run_utc": "2026-12-10T01:33:37Z",
+ "run_utc": "2026-12-10T09:31:53Z",
  "run_status": "ok",
- "last_successful_refresh_utc": "2026-12-10T01:33:37Z",
+ "last_successful_refresh_utc": "2026-12-10T09:31:53Z",
  "errors": {},
  "indicators": [
   {
@@ -11,9 +11,9 @@
    "latest_date": "2026-12-09",
    "latest_value": 5.6853,
    "status": "ok",
-   "previous_date": "2026-12-08",
-   "previous_value": 5.7726,
-   "new_observation": true
+   "previous_date": "2026-12-09",
+   "previous_value": 5.6853,
+   "new_observation": false
   },
   {
    "indicator": "Real effective exchange rate",
@@ -55,9 +55,9 @@
    "latest_date": "2026-12-10",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-09",
+   "previous_date": "2026-12-10",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -77,9 +77,9 @@
    "latest_date": "2026-12-10",
    "latest_value": 9.875,
    "status": "ok",
-   "previous_date": "2026-12-09",
+   "previous_date": "2026-12-10",
    "previous_value": 9.875,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
@@ -88,9 +88,9 @@
    "latest_date": "2026-12-09",
    "latest_value": 22.47,
    "status": "ok",
-   "previous_date": "2026-12-08",
-   "previous_value": 21.63,
-   "new_observation": true
+   "previous_date": "2026-12-09",
+   "previous_value": 22.47,
+   "new_observation": false
   },
   {
    "indicator": "Economic activity (IBC-Br)",
