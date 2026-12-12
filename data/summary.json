@@ -1,8 +1,14 @@
 {
- "run_utc": "2026-12-12T04:18:10Z",
- "run_status": "ok",
+ "run_utc": "2026-12-12T11:02:19Z",
+ "run_status": "partial: 5 of 12 indicators failed",
  "last_successful_refresh_utc": "2026-12-12T04:18:10Z",
- "errors": {},
+ "errors": {
+  "ptax": "RuntimeError: GET failed for https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados {'formato': 'json', 'dataInicial': '01/01/2009', 'dataFinal': '31/12/2018'}: HTTP 503: <html>\r\n  <head>\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s",
+  "selic": "RuntimeError: GET failed for https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados {'formato': 'json', 'dataInicial': '01/01/2009', 'dataFinal': '31/12/2018'}: HTTP 503: <html>\r\n  <head>\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s",
+  "real_rate": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "vol": "RuntimeError: GET failed for https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados {'formato': 'json', 'dataInicial': '01/01/2009', 'dataFinal': '31/12/2018'}: HTTP 503: <html>\r\n  <head>\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s",
+  "ibcbr": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
@@ -10,10 +16,10 @@
    "units": "BRL per USD",
    "latest_date": "2026-12-11",
    "latest_value": 5.7407,
-   "status": "ok",
-   "previous_date": "2026-12-10",
-   "previous_value": 5.7344,
-   "new_observation": true
+   "status": "stale",
+   "previous_date": "2026-12-11",
+   "previous_value": 5.7407,
+   "new_observation": false
   },
   {
    "indicator": "Real effective exchange rate",
@@ -33,9 +39,9 @@
    "latest_date": "2026-11-01",
    "latest_value": 4.82,
    "status": "ok",
-   "previous_date": "2026-10-01",
-   "previous_value": 4.63,
-   "new_observation": true
+   "previous_date": "2026-11-01",
+   "previous_value": 4.82,
+   "new_observation": false
   },
   {
    "indicator": "Inflation expectations",
@@ -54,10 +60,10 @@
    "units": "% per year",
    "latest_date": "2026-12-12",
    "latest_value": 13.75,
-   "status": "ok",
-   "previous_date": "2026-12-11",
+   "status": "stale",
+   "previous_date": "2026-12-12",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -65,7 +71,7 @@
    "units": "% per year",
    "latest_date": "2026-12-01",
    "latest_value": 7.795,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-12-01",
    "previous_value": 7.795,
    "new_observation": false
@@ -77,9 +83,9 @@
    "latest_date": "2026-12-12",
    "latest_value": 9.625,
    "status": "ok",
-   "previous_date": "2026-12-11",
-   "previous_value": 9.875,
-   "new_observation": true
+   "previous_date": "2026-12-12",
+   "previous_value": 9.625,
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
@@ -87,10 +93,10 @@
    "units": "% annualized",
    "latest_date": "2026-12-11",
    "latest_value": 22.18,
-   "status": "ok",
-   "previous_date": "2026-12-10",
-   "previous_value": 22.27,
-   "new_observation": true
+   "status": "stale",
+   "previous_date": "2026-12-11",
+   "previous_value": 22.18,
+   "new_observation": false
   },
   {
    "indicator": "Economic activity (IBC-Br)",
@@ -98,10 +104,10 @@
    "units": "% change vs. same month a year earlier",
    "latest_date": "2026-10-01",
    "latest_value": -0.7,
-   "status": "ok",
-   "previous_date": "2026-09-01",
-   "previous_value": -0.01,
-   "new_observation": true
+   "status": "stale",
+   "previous_date": "2026-10-01",
+   "previous_value": -0.7,
+   "new_observation": false
   },
   {
    "indicator": "Unemployment rate",
