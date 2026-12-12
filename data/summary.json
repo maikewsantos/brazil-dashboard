@@ -1,19 +1,19 @@
 {
- "run_utc": "2026-12-11T10:54:58Z",
+ "run_utc": "2026-12-12T04:18:10Z",
  "run_status": "ok",
- "last_successful_refresh_utc": "2026-12-11T10:54:58Z",
+ "last_successful_refresh_utc": "2026-12-12T04:18:10Z",
  "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-10",
-   "latest_value": 5.7344,
+   "latest_date": "2026-12-11",
+   "latest_value": 5.7407,
    "status": "ok",
    "previous_date": "2026-12-10",
    "previous_value": 5.7344,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Real effective exchange rate",
@@ -30,12 +30,12 @@
    "indicator": "Inflation vs. target",
    "line": "IPCA, 12-month change",
    "units": "% (12-month change)",
-   "latest_date": "2026-10-01",
-   "latest_value": 4.63,
+   "latest_date": "2026-11-01",
+   "latest_value": 4.82,
    "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": 4.63,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Inflation expectations",
@@ -52,10 +52,10 @@
    "indicator": "Policy rate (Selic target)",
    "line": "Selic target",
    "units": "% per year",
-   "latest_date": "2026-12-11",
+   "latest_date": "2026-12-12",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-10",
+   "previous_date": "2026-12-11",
    "previous_value": 13.75,
    "new_observation": true
   },
@@ -74,34 +74,34 @@
    "indicator": "Carry: Selic minus Fed funds",
    "line": "Selic minus Fed funds (midpoint)",
    "units": "Percentage points",
-   "latest_date": "2026-12-11",
-   "latest_value": 9.875,
+   "latest_date": "2026-12-12",
+   "latest_value": 9.625,
    "status": "ok",
    "previous_date": "2026-12-11",
    "previous_value": 9.875,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-10",
-   "latest_value": 22.27,
+   "latest_date": "2026-12-11",
+   "latest_value": 22.18,
    "status": "ok",
    "previous_date": "2026-12-10",
    "previous_value": 22.27,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Economic activity (IBC-Br)",
    "line": "IBC-Br, y/y",
    "units": "% change vs. same month a year earlier",
-   "latest_date": "2026-09-01",
-   "latest_value": -0.01,
+   "latest_date": "2026-10-01",
+   "latest_value": -0.7,
    "status": "ok",
    "previous_date": "2026-09-01",
    "previous_value": -0.01,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Unemployment rate",
