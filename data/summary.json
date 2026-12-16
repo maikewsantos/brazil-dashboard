@@ -1,12 +1,8 @@
 {
- "run_utc": "2026-12-16T05:04:46Z",
- "run_status": "partial: 3 of 12 indicators failed",
- "last_successful_refresh_utc": "2026-12-15T15:24:15Z",
- "errors": {
-  "ibcbr": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "ca": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-  "fiscal": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
- },
+ "run_utc": "2026-12-16T09:29:55Z",
+ "run_status": "ok",
+ "last_successful_refresh_utc": "2026-12-16T09:29:55Z",
+ "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
@@ -15,9 +11,9 @@
    "latest_date": "2026-12-15",
    "latest_value": 5.7868,
    "status": "ok",
-   "previous_date": "2026-12-14",
-   "previous_value": 5.7686,
-   "new_observation": true
+   "previous_date": "2026-12-15",
+   "previous_value": 5.7868,
+   "new_observation": false
   },
   {
    "indicator": "Real effective exchange rate",
@@ -59,9 +55,9 @@
    "latest_date": "2026-12-16",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-15",
+   "previous_date": "2026-12-16",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -81,9 +77,9 @@
    "latest_date": "2026-12-16",
    "latest_value": 9.625,
    "status": "ok",
-   "previous_date": "2026-12-15",
+   "previous_date": "2026-12-16",
    "previous_value": 9.625,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
@@ -92,9 +88,9 @@
    "latest_date": "2026-12-15",
    "latest_value": 21.94,
    "status": "ok",
-   "previous_date": "2026-12-14",
-   "previous_value": 22.02,
-   "new_observation": true
+   "previous_date": "2026-12-15",
+   "previous_value": 21.94,
+   "new_observation": false
   },
   {
    "indicator": "Economic activity (IBC-Br)",
@@ -102,7 +98,7 @@
    "units": "% change vs. same month a year earlier",
    "latest_date": "2026-10-01",
    "latest_value": -0.7,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": -0.7,
    "new_observation": false
@@ -124,7 +120,7 @@
    "units": "% of GDP, 12-month sum",
    "latest_date": "2026-10-01",
    "latest_value": -2.34,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": -2.34,
    "new_observation": false
@@ -135,7 +131,7 @@
    "units": "% of GDP, 12-month sum",
    "latest_date": "2026-10-01",
    "latest_value": 3.38,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": 3.38,
    "new_observation": false
@@ -146,7 +142,7 @@
    "units": "% of GDP",
    "latest_date": "2026-10-01",
    "latest_value": 83.28,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": 83.28,
    "new_observation": false
@@ -157,7 +153,7 @@
    "units": "% of GDP",
    "latest_date": "2026-10-01",
    "latest_value": -0.4,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": -0.4,
    "new_observation": false
