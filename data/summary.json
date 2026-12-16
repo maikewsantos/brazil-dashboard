@@ -1,19 +1,23 @@
 {
- "run_utc": "2026-12-15T15:24:15Z",
- "run_status": "ok",
+ "run_utc": "2026-12-16T05:04:46Z",
+ "run_status": "partial: 3 of 12 indicators failed",
  "last_successful_refresh_utc": "2026-12-15T15:24:15Z",
- "errors": {},
+ "errors": {
+  "ibcbr": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "ca": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "fiscal": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+ },
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-14",
-   "latest_value": 5.7686,
+   "latest_date": "2026-12-15",
+   "latest_value": 5.7868,
    "status": "ok",
    "previous_date": "2026-12-14",
    "previous_value": 5.7686,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Real effective exchange rate",
@@ -52,12 +56,12 @@
    "indicator": "Policy rate (Selic target)",
    "line": "Selic target",
    "units": "% per year",
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "latest_value": 13.75,
    "status": "ok",
    "previous_date": "2026-12-15",
    "previous_value": 13.75,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -74,23 +78,23 @@
    "indicator": "Carry: Selic minus Fed funds",
    "line": "Selic minus Fed funds (midpoint)",
    "units": "Percentage points",
-   "latest_date": "2026-12-15",
+   "latest_date": "2026-12-16",
    "latest_value": 9.625,
    "status": "ok",
    "previous_date": "2026-12-15",
    "previous_value": 9.625,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-14",
-   "latest_value": 22.02,
+   "latest_date": "2026-12-15",
+   "latest_value": 21.94,
    "status": "ok",
    "previous_date": "2026-12-14",
    "previous_value": 22.02,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Economic activity (IBC-Br)",
@@ -98,7 +102,7 @@
    "units": "% change vs. same month a year earlier",
    "latest_date": "2026-10-01",
    "latest_value": -0.7,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": -0.7,
    "new_observation": false
@@ -120,7 +124,7 @@
    "units": "% of GDP, 12-month sum",
    "latest_date": "2026-10-01",
    "latest_value": -2.34,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": -2.34,
    "new_observation": false
@@ -131,7 +135,7 @@
    "units": "% of GDP, 12-month sum",
    "latest_date": "2026-10-01",
    "latest_value": 3.38,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": 3.38,
    "new_observation": false
@@ -142,7 +146,7 @@
    "units": "% of GDP",
    "latest_date": "2026-10-01",
    "latest_value": 83.28,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": 83.28,
    "new_observation": false
@@ -153,7 +157,7 @@
    "units": "% of GDP",
    "latest_date": "2026-10-01",
    "latest_value": -0.4,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": -0.4,
    "new_observation": false
