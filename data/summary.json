@@ -1,11 +1,8 @@
 {
- "run_utc": "2026-12-17T17:14:42Z",
- "run_status": "partial: 2 of 12 indicators failed",
- "last_successful_refresh_utc": "2026-12-17T01:46:30Z",
- "errors": {
-  "ipca": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-",
-  "unemp": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
- },
+ "run_utc": "2026-12-18T00:30:24Z",
+ "run_status": "ok",
+ "last_successful_refresh_utc": "2026-12-18T00:30:24Z",
+ "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
@@ -14,9 +11,9 @@
    "latest_date": "2026-12-17",
    "latest_value": 5.7256,
    "status": "ok",
-   "previous_date": "2026-12-16",
-   "previous_value": 5.7691,
-   "new_observation": true
+   "previous_date": "2026-12-17",
+   "previous_value": 5.7256,
+   "new_observation": false
   },
   {
    "indicator": "Real effective exchange rate",
@@ -35,7 +32,7 @@
    "units": "% (12-month change)",
    "latest_date": "2026-11-01",
    "latest_value": 4.82,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-11-01",
    "previous_value": 4.82,
    "new_observation": false
@@ -55,12 +52,12 @@
    "indicator": "Policy rate (Selic target)",
    "line": "Selic target",
    "units": "% per year",
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "latest_value": 13.75,
    "status": "ok",
    "previous_date": "2026-12-17",
    "previous_value": 13.75,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -77,12 +74,12 @@
    "indicator": "Carry: Selic minus Fed funds",
    "line": "Selic minus Fed funds (midpoint)",
    "units": "Percentage points",
-   "latest_date": "2026-12-17",
+   "latest_date": "2026-12-18",
    "latest_value": 9.625,
    "status": "ok",
    "previous_date": "2026-12-17",
    "previous_value": 9.625,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "BRL realized volatility",
@@ -91,9 +88,9 @@
    "latest_date": "2026-12-17",
    "latest_value": 21.37,
    "status": "ok",
-   "previous_date": "2026-12-16",
-   "previous_value": 21.46,
-   "new_observation": true
+   "previous_date": "2026-12-17",
+   "previous_value": 21.37,
+   "new_observation": false
   },
   {
    "indicator": "Economic activity (IBC-Br)",
@@ -112,7 +109,7 @@
    "units": "% of labour force",
    "latest_date": "2026-10-01",
    "latest_value": 5.1,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": 5.1,
    "new_observation": false
