@@ -1,9 +1,10 @@
 {
- "run_utc": "2026-12-22T02:40:42Z",
- "run_status": "partial: 2 of 12 indicators failed",
+ "run_utc": "2026-12-22T18:00:24Z",
+ "run_status": "partial: 3 of 12 indicators failed",
  "last_successful_refresh_utc": "2026-12-18T16:48:55Z",
  "errors": {
   "ipca": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-",
+  "selic": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
   "unemp": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
  },
  "indicators": [
@@ -57,10 +58,10 @@
    "units": "% per year",
    "latest_date": "2026-12-22",
    "latest_value": 13.75,
-   "status": "ok",
-   "previous_date": "2026-12-21",
+   "status": "stale",
+   "previous_date": "2026-12-22",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -80,9 +81,9 @@
    "latest_date": "2026-12-22",
    "latest_value": 9.625,
    "status": "ok",
-   "previous_date": "2026-12-18",
+   "previous_date": "2026-12-22",
    "previous_value": 9.625,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
