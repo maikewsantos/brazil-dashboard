@@ -1,9 +1,10 @@
 {
- "run_utc": "2026-12-21T20:17:41Z",
- "run_status": "partial: 1 of 12 indicators failed",
+ "run_utc": "2026-12-22T02:40:42Z",
+ "run_status": "partial: 2 of 12 indicators failed",
  "last_successful_refresh_utc": "2026-12-18T16:48:55Z",
  "errors": {
-  "carry": "RuntimeError: GET failed for https://fred.stlouisfed.org/graph/fredgraph.csv {'id': 'DFEDTARU', 'cosd': '2009-01-01'}: HTTP 403: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63"
+  "ipca": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-",
+  "unemp": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
  },
  "indicators": [
   {
@@ -13,9 +14,9 @@
    "latest_date": "2026-12-21",
    "latest_value": 5.6759,
    "status": "ok",
-   "previous_date": "2026-12-18",
-   "previous_value": 5.6807,
-   "new_observation": true
+   "previous_date": "2026-12-21",
+   "previous_value": 5.6759,
+   "new_observation": false
   },
   {
    "indicator": "Real effective exchange rate",
@@ -34,7 +35,7 @@
    "units": "% (12-month change)",
    "latest_date": "2026-11-01",
    "latest_value": 4.82,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-11-01",
    "previous_value": 4.82,
    "new_observation": false
@@ -46,18 +47,18 @@
    "latest_date": "2026-12-18",
    "latest_value": 5.52,
    "status": "ok",
-   "previous_date": "2026-12-11",
-   "previous_value": 5.51,
-   "new_observation": true
+   "previous_date": "2026-12-18",
+   "previous_value": 5.52,
+   "new_observation": false
   },
   {
    "indicator": "Policy rate (Selic target)",
    "line": "Selic target",
    "units": "% per year",
-   "latest_date": "2026-12-21",
+   "latest_date": "2026-12-22",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-19",
+   "previous_date": "2026-12-21",
    "previous_value": 13.75,
    "new_observation": true
   },
@@ -69,19 +70,19 @@
    "latest_value": 7.798,
    "status": "ok",
    "previous_date": "2026-12-01",
-   "previous_value": 7.806,
+   "previous_value": 7.798,
    "new_observation": false
   },
   {
    "indicator": "Carry: Selic minus Fed funds",
    "line": "Selic minus Fed funds (midpoint)",
    "units": "Percentage points",
-   "latest_date": "2026-12-18",
+   "latest_date": "2026-12-22",
    "latest_value": 9.625,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-12-18",
    "previous_value": 9.625,
-   "new_observation": false
+   "new_observation": true
   },
   {
    "indicator": "BRL realized volatility",
@@ -90,9 +91,9 @@
    "latest_date": "2026-12-21",
    "latest_value": 20.79,
    "status": "ok",
-   "previous_date": "2026-12-18",
-   "previous_value": 21.44,
-   "new_observation": true
+   "previous_date": "2026-12-21",
+   "previous_value": 20.79,
+   "new_observation": false
   },
   {
    "indicator": "Economic activity (IBC-Br)",
@@ -111,7 +112,7 @@
    "units": "% of labour force",
    "latest_date": "2026-10-01",
    "latest_value": 5.1,
-   "status": "ok",
+   "status": "stale",
    "previous_date": "2026-10-01",
    "previous_value": 5.1,
    "new_observation": false
