@@ -1,21 +1,18 @@
 {
- "run_utc": "2026-12-23T01:20:41Z",
- "run_status": "partial: 2 of 12 indicators failed",
- "last_successful_refresh_utc": "2026-12-18T16:48:55Z",
- "errors": {
-  "ipca": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-",
-  "unemp": "RuntimeError: GET failed for https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/all : HTTP 403: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-"
- },
+ "run_utc": "2026-12-23T17:56:01Z",
+ "run_status": "ok",
+ "last_successful_refresh_utc": "2026-12-23T17:56:01Z",
+ "errors": {},
  "indicators": [
   {
    "indicator": "Nominal exchange rate",
    "line": "BRL per USD",
    "units": "BRL per USD",
-   "latest_date": "2026-12-22",
-   "latest_value": 5.6635,
+   "latest_date": "2026-12-23",
+   "latest_value": 5.6568,
    "status": "ok",
-   "previous_date": "2026-12-21",
-   "previous_value": 5.6759,
+   "previous_date": "2026-12-22",
+   "previous_value": 5.6635,
    "new_observation": true
   },
   {
@@ -35,7 +32,7 @@
    "units": "% (12-month change)",
    "latest_date": "2026-11-01",
    "latest_value": 4.82,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-11-01",
    "previous_value": 4.82,
    "new_observation": false
@@ -58,9 +55,9 @@
    "latest_date": "2026-12-23",
    "latest_value": 13.75,
    "status": "ok",
-   "previous_date": "2026-12-22",
+   "previous_date": "2026-12-23",
    "previous_value": 13.75,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "Ex-ante real policy rate",
@@ -80,19 +77,19 @@
    "latest_date": "2026-12-23",
    "latest_value": 9.625,
    "status": "ok",
-   "previous_date": "2026-12-22",
+   "previous_date": "2026-12-23",
    "previous_value": 9.625,
-   "new_observation": true
+   "new_observation": false
   },
   {
    "indicator": "BRL realized volatility",
    "line": "21-day realized vol",
    "units": "% annualized",
-   "latest_date": "2026-12-22",
-   "latest_value": 20.0,
+   "latest_date": "2026-12-23",
+   "latest_value": 19.06,
    "status": "ok",
-   "previous_date": "2026-12-21",
-   "previous_value": 20.79,
+   "previous_date": "2026-12-22",
+   "previous_value": 20.0,
    "new_observation": true
   },
   {
@@ -112,7 +109,7 @@
    "units": "% of labour force",
    "latest_date": "2026-10-01",
    "latest_value": 5.1,
-   "status": "stale",
+   "status": "ok",
    "previous_date": "2026-10-01",
    "previous_value": 5.1,
    "new_observation": false
